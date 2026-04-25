@@ -2,8 +2,18 @@ import { PostCard } from "@/components/ui/PostCard";
 
 // Temporary static data for visualization
 const posts = [
-  { id: 1, title: "Building in Public", excerpt: "Why transparency matters in development.", date: "April 25, 2026" },
-  { id: 2, title: "Next.js App Router", excerpt: "Mastering layouts and server components.", date: "April 24, 2026" },
+  {
+    id: 1,
+    title: "Building in Public",
+    excerpt: "Why transparency matters in development.",
+    date: "April 25, 2026",
+  },
+  {
+    id: 2,
+    title: "Next.js App Router",
+    excerpt: "Mastering layouts and server components.",
+    date: "April 24, 2026",
+  },
 ];
 
 export default function Home() {
